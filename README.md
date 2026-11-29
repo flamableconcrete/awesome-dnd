@@ -142,6 +142,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Dungeon Scrawl](https://www.dungeonscrawl.com) - Old school maps in minutes.
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Web application generating interactive and customizable (world) maps.
 - [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator) - This application generates a random medieval city layout of a requested size.
+- [Battlemap Weaver](https://battlemapweaver.com/en.html) - Procedural battlemaps of medieval buildings and places (inns, farmsteads, village squares, churchyards) with every floor, seasons, time of day and ruins. Exports PNG, print PDF and Universal VTT (.dd2vtt) with walls, doors and lights, plus a free Foundry VTT module. No AI-generated maps. Free tier, optional Pro.
 
 *Pre-made maps of all types*
 
