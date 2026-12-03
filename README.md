@@ -243,6 +243,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Worldographer](https://worldographer.com)
 - [Hobbyte](https://hobbyte.net)
 - [Realm Works](https://www.wolflair.com/realmworks)
+- [Dungeon Master Tool](https://dungeon-master-tool.com) - Free, offline-first DM app for Windows, Linux, macOS and Android with linked worldbuilding cards, a battle map with fog of war, a second-screen player view and SRD 5.2.1 content.
 
 ## Mobile Applications
 
