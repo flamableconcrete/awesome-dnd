@@ -124,6 +124,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Monsters by Challenge Rating 1.0](https://media.wizards.com/2014/downloads/dnd/MM_MonstersCR.pdf)
 - [Monsters by Type 1.0](https://media.wizards.com/2015/downloads/dnd/DnD_MonstersByType_1.0.pdf)
 - [Improved Initiative](https://improvedinitiative.app/)
+- [The Long Table Encounter Simulator](https://longtabletools.com/tools/encounter-simulator) - Runs a party against monsters hundreds of times under the 2024 rules and shows how often someone goes down, dies or the party wipes.
 
 ### Names
 
