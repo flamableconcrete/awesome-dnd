@@ -142,6 +142,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Dungeon Scrawl](https://www.dungeonscrawl.com) - Old school maps in minutes.
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Web application generating interactive and customizable (world) maps.
 - [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator) - This application generates a random medieval city layout of a requested size.
+- [FantasyGen](https://fantasygen.net/) - AI generator for D&D battle, dungeon, city, and world maps, plus a free Token Maker and Battle Map Printer that run in the browser with no account.
 
 *Pre-made maps of all types*
 
