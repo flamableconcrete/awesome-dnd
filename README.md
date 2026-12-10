@@ -120,6 +120,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 *Tools for building encounters*
 
 - [D&D Beyond: Monsters](https://www.dndbeyond.com/monsters)
+- [D20 Desk](https://d20desk.com/) - Free browser initiative tracker, encounter builder and printable DM screen based on the 5.2.1 SRD.
 - [Kobold club encounter builder](https://koboldplus.club/)
 - [Monsters by Challenge Rating 1.0](https://media.wizards.com/2014/downloads/dnd/MM_MonstersCR.pdf)
 - [Monsters by Type 1.0](https://media.wizards.com/2015/downloads/dnd/DnD_MonstersByType_1.0.pdf)
