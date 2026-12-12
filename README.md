@@ -92,6 +92,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 *Track your campaigns here*
 
 - [Kanka](https://kanka.io/) - A tool for Dungeon Masters to manage campaign notes.
+- [Lore Ledger](https://loreledger.io/) - A campaign manager for Dungeon Masters with linked notes, session plans, hex maps, and per-player sharing; players join free.
 - [Obsidian Portal](https://www.obsidianportal.com) - A one stop portal for the whole party to share a wiki, blog posts, maps, and other campaign resources.
 - [ScryRPG](https://scryrpg.com/) - A shared campaign manager with party inventory, character sheets, shops, loot, a linked lore wiki, and an AI familiar.
 
