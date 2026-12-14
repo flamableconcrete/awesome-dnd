@@ -177,6 +177,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 
 - [Neural Initiative](https://neuralinitiative.ai) - Hosted AI Dungeon Master for 5e: persistent campaign memory, a coded rules engine with real dice, voice narration, solo or up to four players in the browser.
 - [claude-dnd-skill](https://github.com/neuralinitiative/claude-dnd-skill) - Open-source AI DM for Claude Code; the engine Neural Initiative is built on.
+- [Hermit Quest](https://quest.hermitsh.ai/) - D&D 5e campaigns where your own Claude is the AI Dungeon Master; Quest keeps the character sheets, rolls real dice, and tracks quests and the map. Needs a Claude account.
 
 ### Virtual Tabletops
 
