@@ -154,6 +154,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [VTT Token Maker](https://thefatefulforce.com/battle-resources/token-creator/)
 - [Token Stamp 2](https://rolladvantage.com/tokenstamp/)
 - [2 Minute Tabletop Token Editor](https://tools.2minutetabletop.com/token-editor/)
+- [D&D 5e Size Chart & 300 DPI Token Scale Lab](https://playsizecomparison.com/dnd-size-chart) - Interactive SRD 5.2.1 creature size comparison (Tiny to Gargantuan) with 1-inch battle-mat grid overlay and true 300 DPI printable token sheet export.
 
 ### Generator
 
