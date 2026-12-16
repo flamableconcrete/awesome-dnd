@@ -177,6 +177,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 
 - [Neural Initiative](https://neuralinitiative.ai) - Hosted AI Dungeon Master for 5e: persistent campaign memory, a coded rules engine with real dice, voice narration, solo or up to four players in the browser.
 - [claude-dnd-skill](https://github.com/neuralinitiative/claude-dnd-skill) - Open-source AI DM for Claude Code; the engine Neural Initiative is built on.
+- [Open Game Master](https://opengamemaster.com) - AI game master for 5e (SRD 5.1) that runs on your own machine with a local model or a cloud provider: coded rules with real dice, a battle map, scene pictures, solo or multiplayer, desktop and Android apps.
 
 ### Virtual Tabletops
 
