@@ -170,6 +170,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [One Page Dungeon generator](https://watabou.itch.io/one-page-dungeon)
 - [Perilous Shores](https://watabou.itch.io/perilous-shores)
 - [Mystic Waffle](https://www.mysticwaffle.com) - Free procedural dungeon and loot generator with a grid-based map drawing suite.
+- [Realmforge](https://realmforge.cto.site/create) - Free 5.5e (2024 rules) one-shot generator: choose party level, party size and theme to get a three-encounter adventure with read-aloud text, stat blocks, a battle map and a VTT export, all reproducible from a link
 
 ### AI Game Masters
 
