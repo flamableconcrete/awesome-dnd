@@ -132,6 +132,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Fantasy Name Generators](https://fantasynamegenerators.com)
 - [NameLore](https://namelore.io) - Fantasy name generator where every name comes with its meaning and real Old Norse etymology; covers elves, dwarves, dragons, cities, kingdoms, and more.
 - [Japanese Name Generator](https://japanesenamegen.com) - Authentic Japanese names with real kanji, readings and meanings; handy for eastern-inspired settings like Kara-Tur.
+- [Repixify Last Name Generator](https://www.repixify.com/tools/last-name-generator) - Origin-based surname generator with 680 real-culture surnames across 16 origins with etymologies, plus a First-Name Flow Matcher and optional AI surname mode.
 
 ### Maps
 
