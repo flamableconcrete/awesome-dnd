@@ -284,6 +284,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
   - [D&D sounds ready to mix](https://bit.ly/2fZ4ypf)
 - [Syrinscape](https://syrinscape.com)
 - [Ambient Mixer D&D sounds](https://www.ambient-mixer.com/s/d&d)
+- [Soundgoyle](https://soundgoyle.com) - Soundboard with ready-made scenes of music, ambience and effects, played in the room or over Discord.
 
 ## Developer Tools
 
