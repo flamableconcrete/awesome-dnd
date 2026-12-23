@@ -233,6 +233,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Alphastream's Forgotten Realms Timeline](https://alphastream.org/index.php/2020/04/09/the-official-timeline-for-the-forgotten-realms-and-its-adventures/) - Interactive calendar of the history of the Realms.
 - [Broderick's Compendium: Plants and Fungi Across the Realm](https://www.reddit.com/r/DnD/comments/83oupp/brodericks_compendium_plants_and_fungi_across_the/) - Guide to over 600 fantasy plants for druids, poisoners, potion-crafters, and herbalists.
 - [Conjuration List](https://imgur.com/a/nZqbW) - A table of all beasts, celestials, elementals, fey, and fiends that your PC's may conjure with Conjure Animals, Conjure Celestial, Conjure Elemental, Conjure Fey.
+- [Gameboardly DnD Dice Roller](https://gameboardly.com/dnd-dice-roller) - Free browser 5e dice roller (Web Crypto RNG) with Advantage/Disadvantage, 2d6/3d6/4d6/8d6 presets, D100 percentile mode, and ad-free embeddable widgets.
 
 ## Desktop Applications
 
