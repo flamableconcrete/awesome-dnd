@@ -132,6 +132,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Fantasy Name Generators](https://fantasynamegenerators.com)
 - [NameLore](https://namelore.io) - Fantasy name generator where every name comes with its meaning and real Old Norse etymology; covers elves, dwarves, dragons, cities, kingdoms, and more.
 - [Japanese Name Generator](https://japanesenamegen.com) - Authentic Japanese names with real kanji, readings and meanings; handy for eastern-inspired settings like Kara-Tur.
+- [DnD Namer](https://dndnamer.com/) - Free fantasy & D&D name generator across 89 traditions built on documented phonetics, with saved name bank, static JSON API, Discord bot, and offline Foundry VTT module.
 
 ### Maps
 
