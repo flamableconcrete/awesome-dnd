@@ -86,6 +86,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Reaper Minis](https://www.reapermini.com/FigureFinder) - Very popular pre-made minis.
 - [Anvl](https://anvl.co) - Custom miniatures.
 - [Eldritch Foundry](https://eldritch-foundry.com/) - Even more custom miniatures.
+- [Almighty AI Miniature Maker](https://almighty.you/ai-miniature-maker) - Turn character art or photos into 3D-printable tabletop miniature STLs with browser preview before download.
 
 ### Campaign Tracking
 
