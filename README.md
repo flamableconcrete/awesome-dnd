@@ -87,6 +87,8 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [Anvl](https://anvl.co) - Custom miniatures.
 - [Eldritch Foundry](https://eldritch-foundry.com/) - Even more custom miniatures.
 
+- [Almighty](https://almighty.you/image-to-stl) - Turn character art or sketches into 3D-printable STL/3MF tabletop miniatures (inspect in 3D before paying, from $2; also includes free browser STL repair/splitter tools and CC0 sample miniatures).
+
 ### Campaign Tracking
 
 *Track your campaigns here*
