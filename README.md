@@ -141,6 +141,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [RPG Map Editor](https://deepnight.net/tools/rpg-map/) - Top-down 2D grid-based map editor.
 - [Dungeon Scrawl](https://www.dungeonscrawl.com) - Old school maps in minutes.
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Web application generating interactive and customizable (world) maps.
+- [Fantasy Map Generator](https://fantasymapgenerator.online/dnd-map-generator) - Free browser generator for campaign world, continent, island and archipelago maps. Not a dungeon or battle map.
 - [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator) - This application generates a random medieval city layout of a requested size.
 
 *Pre-made maps of all types*
